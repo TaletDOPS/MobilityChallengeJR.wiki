@@ -1,12 +1,15 @@
 1. Prueba de Codificación – Contador Básico
 
-1.1. Objetivo
+1.1. Objetivo.
+
 El objetivo de la siguiente prueba es demostrar la competencia mínima y básica de programación en movilidad sobre tecnología ANDROID.
 
-1.2. Alcance
+1.2. Alcance.
+
 Esta prueba es para desarrollar en ANDROID una aplicación nativa que realice la función de contador manual.
 
 1.3. Requerimientos básicos.
+
 Lo mínimo que tiene que incluir la aplicación es:
 Prueba: Contador Básico
 Requerimientos funcionales
@@ -29,7 +32,8 @@ Y de manera visual
 contador.
  Añadir un checkbox, para seleccionar entre permitir una cuenta negativa o no.
 
-1.4. Criterios de evaluación
+1.4. Criterios de evaluación.
+
 El objetivo mínimo de la prueba es realizar una aplicación que cumpla los requerimientos funcionales y visuales indicados.
 Se considerará como EXTRA BONUS los requerimientos adicionales indicados.
 El plazo para desarrollar este ejercicio, se ha limitado a 4 horas, desde la entrega de esta prueba.
